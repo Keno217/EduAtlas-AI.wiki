@@ -111,4 +111,4 @@ i. GitHub for version control and Jira for project management and time tracking
 
 ## Project Wiki Link
 
-Link
+[Link](https://github.com/Keno217/EduAtlas-AI/wiki/Wiki-Links)
