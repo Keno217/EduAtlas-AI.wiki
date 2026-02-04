@@ -45,3 +45,8 @@
 - Research machine learning fundamentals
 - Explore LLM training workflows
 - Investigate Meta Glasses SDK
+
+---
+
+## EduAtlas Feasibility Presentation
+- https://docs.google.com/presentation/d/1-y67KSfE7x1jglPWum4G3Rla2YshXZmxw74oZAwkhUA/edit?usp=sharing
